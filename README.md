@@ -6,7 +6,7 @@ CodeAlpha Data Analytics Internship, Task 3
 Python, Pandas, Matplotlib, Seaborn, Google Colab
 
 ## Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](dashboard%20(1).png)
 
 ## Key Insights
 - Technology is the most profitable category.
